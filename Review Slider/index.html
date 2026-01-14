@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Reviews</h2>
+        <div class="box">
+            <img id="img" src="Images/ProfilePic.png" alt="">
+            <p class="name" id="name">Abdullah Hamdani</p>
+            <p class="field" id="field">cousin of mamdani</p>
+            <p class="review" id="review">Ashas bhai jesa to koi hai hi nhi. Me khud bhai se Tution leta hun. Ap sab bhi liya karo. Big Fan Brooo!!!!</p>
+            <div class="buttons">
+                <button onclick="cardDataChangerDown()" class="btn-left" id="btnLeft">
+                    <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <button onclick="cardDataChangerUp()" class="btn-right" id="btnRight">
+                    <i class="fa-solid fa-angle-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
